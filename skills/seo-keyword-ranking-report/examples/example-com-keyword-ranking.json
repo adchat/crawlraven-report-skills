@@ -1,0 +1,274 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Keyword ranking report",
+  "cover_title": "Where example.com ranks",
+  "cover_subtitle": "18 Nov to 15 Dec 2026 vs 21 Oct to 17 Nov",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console via CrawlRaven; CrawlRaven target keywords",
+  "footer": "example.com  ·  Keyword ranking report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "18 Nov 2026",
+    "end": "15 Dec 2026",
+    "compare_start": "21 Oct",
+    "compare_end": "17 Nov"
+  },
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "Rankings",
+      "headline": "168 of the store's top 300 searches are on Google's first page, up from 151 last month.",
+      "wins": [
+        {
+          "big": "168",
+          "label": "Searches on page one",
+          "sub": "Of the top 300, up from 151"
+        },
+        {
+          "big": "44",
+          "label": "In the top 3",
+          "sub": "Up from 39"
+        },
+        {
+          "big": "19 of 24",
+          "label": "Target searches on the planned page",
+          "sub": "2 show the wrong page"
+        },
+        {
+          "big": "11.9",
+          "label": "Average position",
+          "sub": "Up from 12.8"
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "eyebrow": "Biggest movers",
+      "headline": "The racing shoes guide moved from position 8.4 to 3.9, the biggest climb this month.",
+      "stat": {
+        "big": "+17",
+        "label": "searches moved onto page one",
+        "sub": "151 to 168"
+      },
+      "queries": [
+        {
+          "label": "carbon plate racing shoes",
+          "before": 8.4,
+          "now": 3.9
+        },
+        {
+          "label": "trail running shoes women",
+          "before": 9.8,
+          "now": 4.6
+        },
+        {
+          "label": "best running shoes for flat feet",
+          "before": 6.1,
+          "now": 3.2
+        },
+        {
+          "label": "running shoe deals",
+          "before": 24.0,
+          "now": 7.1
+        },
+        {
+          "label": "half size running shoes",
+          "before": 31.5,
+          "now": 8.8
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "eyebrow": "Where you rank",
+      "headline": "More searches moved into the top 10, and fewer sit below position 20.",
+      "categories": [
+        "Top 3",
+        "4 to 10",
+        "11 to 20",
+        "21 and below"
+      ],
+      "series": [
+        {
+          "name": "18 Nov to 15 Dec",
+          "values": [
+            44,
+            124,
+            78,
+            54
+          ]
+        },
+        {
+          "name": "21 Oct to 17 Nov",
+          "values": [
+            39,
+            112,
+            86,
+            63
+          ]
+        }
+      ],
+      "number_format": "0",
+      "takeaways": [
+        {
+          "change": "+5",
+          "good": true,
+          "label": "Top 3",
+          "detail": "39 to 44 searches"
+        },
+        {
+          "change": "+12",
+          "good": true,
+          "label": "Positions 4 to 10",
+          "detail": "112 to 124"
+        },
+        {
+          "change": "-9",
+          "good": true,
+          "label": "21 and below",
+          "detail": "63 to 54"
+        }
+      ],
+      "caption": "Sample data. The store's top 300 searches by views, Search Console via CrawlRaven."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Target searches",
+      "headline": "Google shows the planned page for 19 of the 24 target searches; two show a product page instead of the guide.",
+      "columns": [
+        "Search",
+        "Planned page",
+        "Position",
+        "Clicks",
+        "Status"
+      ],
+      "widths": [
+        3.2,
+        3.0,
+        1.0,
+        0.9,
+        1.6
+      ],
+      "rows": [
+        [
+          "running shoe size guide",
+          "Size guide",
+          "1.9",
+          "1,480",
+          {
+            "text": "On target",
+            "status": "good"
+          }
+        ],
+        [
+          "best running shoes for flat feet",
+          "Flat feet guide",
+          "3.2",
+          "1,120",
+          {
+            "text": "On target",
+            "status": "good"
+          }
+        ],
+        [
+          "carbon plate racing shoes",
+          "Racing shoes guide",
+          "3.9",
+          "690",
+          {
+            "text": "On target",
+            "status": "good"
+          }
+        ],
+        [
+          "trail running shoes",
+          "Trail shoes page",
+          "13.4",
+          "210",
+          {
+            "text": "Page two",
+            "status": "warn"
+          }
+        ],
+        [
+          "best cushioned running shoes",
+          "Cushioned shoes guide",
+          "6.8",
+          "320",
+          {
+            "text": "Wrong page",
+            "status": "bad"
+          }
+        ],
+        [
+          "stability running shoes",
+          "Stability shoes guide",
+          "11.7",
+          "140",
+          {
+            "text": "Wrong page",
+            "status": "bad"
+          }
+        ]
+      ],
+      "caption": "Sample data. CrawlRaven target keywords and target page check, last 28 days."
+    },
+    {
+      "type": "setback",
+      "eyebrow": "Needs improvement",
+      "headline": "\"Trail running shoes\" fell from position 7.8 to 13.4 after Google's update. We fix the page by 15 Jan.",
+      "problem": {
+        "label": "Position for \"trail running shoes\"",
+        "before": "7.8",
+        "now": "13.4",
+        "change": "-5.6",
+        "why": "The men's and unisex trail shoes still use the supplier's descriptions, which Google's update pushed down."
+      },
+      "action": {
+        "what": "Rewrite the 20 trail shoe pages and link them from the trail guide",
+        "when": "By 15 Jan",
+        "measure": "Back on page one by 15 Feb"
+      }
+    },
+    {
+      "type": "actions",
+      "eyebrow": "Next month",
+      "headline": "Next month we fix the trail page, point the two wrong pages at their guides and target 30 new searches.",
+      "actions": [
+        {
+          "title": "Rewrite the 20 trail shoe pages",
+          "why": "Win back page one for trail searches",
+          "when": "By 15 Jan"
+        },
+        {
+          "title": "Link the cushioned and stability guides from product pages",
+          "why": "So Google shows the guide, not one shoe",
+          "when": "By 8 Jan"
+        },
+        {
+          "title": "Add 30 winter and race-season searches to tracking",
+          "why": "They peak from January",
+          "when": "By 5 Jan"
+        },
+        {
+          "title": "Refresh the five guides at positions 4 to 6",
+          "why": "Closest to the top 3",
+          "when": "By 22 Jan"
+        }
+      ]
+    }
+  ]
+}

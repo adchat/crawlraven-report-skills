@@ -1,0 +1,430 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "6-month SEO review",
+  "cover_title": "Your 6-month review",
+  "cover_subtitle": "1 Jul to 15 Dec 2026  ·  measured against 3 Jun to 30 Jun, the 28 days before we started",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven",
+  "footer": "example.com  ·  6-month SEO review  ·  1 Jul to 15 Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "1 Jul 2026",
+    "end": "15 Dec 2026",
+    "baseline_start": "3 Jun 2026",
+    "baseline_end": "30 Jun 2026",
+    "now_start": "18 Nov 2026",
+    "now_end": "15 Dec 2026"
+  },
+  "client_summary": "Six-month review: Google clicks are up 43% (18,400 to 26,400 per 28 days) and orders from Google up 71% (410 to 702). Google sent 143,100 clicks since 1 Jul, 32,700 more than the starting pace. We published 58 new pages and refreshed 51. Product pages are still behind after Google's November update; the rewrite starts in January. Next: our plan for January to June. Full review: [link to deck].",
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "Six months in numbers",
+      "headline": "Since 1 July, Google sent 143,100 clicks, 32,700 more than the starting pace, and orders from Google are up 71%.",
+      "wins": [
+        {
+          "big": "+43%",
+          "label": "Google clicks a month",
+          "sub": "18,400 to 26,400"
+        },
+        {
+          "big": "+71%",
+          "label": "Orders from Google",
+          "sub": "410 to 702 a month"
+        },
+        {
+          "big": "$86,300",
+          "label": "Sales from Google",
+          "sub": "Up from $49,200 a month"
+        },
+        {
+          "big": "32,700",
+          "label": "Clicks above the starting pace",
+          "sub": "143,100 in six months"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Before and after",
+      "headline": "Clicks are up 43%, and a bigger share of visitors buy than when we started.",
+      "columns": [
+        "Measure",
+        "Before (3 Jun to 30 Jun)",
+        "Now (18 Nov to 15 Dec)",
+        "Change"
+      ],
+      "widths": [
+        3.0,
+        2.2,
+        2.2,
+        1.6
+      ],
+      "rows": [
+        [
+          "Google clicks",
+          "18,400",
+          "26,400",
+          {
+            "text": "+43%",
+            "status": "good"
+          }
+        ],
+        [
+          "Times shown in Google",
+          "1.12M",
+          "1.26M",
+          {
+            "text": "+13%",
+            "status": "good"
+          }
+        ],
+        [
+          "Average position",
+          "18.6",
+          "11.9",
+          {
+            "text": "6.7 places higher",
+            "status": "good"
+          }
+        ],
+        [
+          "Share of views clicked",
+          "1.6%",
+          "2.1%",
+          {
+            "text": "+0.5 pts",
+            "status": "good"
+          }
+        ],
+        [
+          "Visits from Google",
+          "24,100",
+          "35,100",
+          {
+            "text": "+46%",
+            "status": "good"
+          }
+        ],
+        [
+          "Orders from Google",
+          "410",
+          "702",
+          {
+            "text": "+71%",
+            "status": "good"
+          }
+        ],
+        [
+          "Visits that buy",
+          "1.70%",
+          "2.00%",
+          {
+            "text": "+0.3 pts",
+            "status": "good"
+          }
+        ]
+      ],
+      "caption": "Sample data. Search Console and GA4 via CrawlRaven. The latest block includes Black Friday."
+    },
+    {
+      "type": "trend",
+      "eyebrow": "Google traffic",
+      "headline": "Clicks grew in five of the six months and held above 25,000 through Google's November update.",
+      "metric_label": "Google clicks per 28 days",
+      "categories": [
+        "28 Jul",
+        "25 Aug",
+        "22 Sep",
+        "20 Oct",
+        "17 Nov",
+        "15 Dec"
+      ],
+      "current": [
+        19300,
+        21600,
+        23900,
+        26800,
+        25100,
+        26400
+      ],
+      "current_label": "28 days ending",
+      "kpis": [
+        {
+          "label": "Total since 1 Jul",
+          "now": "143,100",
+          "change": "+32,700 vs starting pace",
+          "good": true
+        },
+        {
+          "label": "Best month",
+          "now": "26,800",
+          "change": "Ending 20 Oct",
+          "good": true
+        },
+        {
+          "label": "Latest month",
+          "now": "26,400",
+          "change": "+5% on November",
+          "good": true
+        }
+      ],
+      "callout": "The dip ending 17 Nov is Google's November core update hitting product pages."
+    },
+    {
+      "type": "goal",
+      "eyebrow": "Goal progress",
+      "headline": "At 26,400 clicks a month, the site is ahead of the straight line to 35,000 a month by June 2027.",
+      "categories": [
+        "28 Jul",
+        "25 Aug",
+        "22 Sep",
+        "20 Oct",
+        "17 Nov",
+        "15 Dec"
+      ],
+      "actual": [
+        19300,
+        21600,
+        23900,
+        26800,
+        25100,
+        26400
+      ],
+      "on_track": [
+        19673,
+        20947,
+        22220,
+        23494,
+        24767,
+        26041
+      ],
+      "start_value": 18400,
+      "now_value": 26400,
+      "goal_value": 35000,
+      "goal_date": "Jun 2027",
+      "on_track_value": 26041,
+      "actual_label": "Clicks in 28 days",
+      "goal_label": "Goal: 35,000 clicks a month",
+      "example": true,
+      "caption": "Half of the way from the start to the goal, at the halfway point."
+    },
+    {
+      "type": "bars",
+      "eyebrow": "Biggest wins",
+      "headline": "Five pages added 7,740 clicks a month between them, and three of them didn't exist in June.",
+      "before_label": "3 Jun to 30 Jun",
+      "now_label": "18 Nov to 15 Dec",
+      "pages": [
+        {
+          "label": "Running shoe size guide",
+          "before": 620,
+          "now": 2640,
+          "change": "+2,020",
+          "good": true,
+          "detail": "Refreshed in July"
+        },
+        {
+          "label": "Best running shoes for flat feet",
+          "before": 380,
+          "now": 2110,
+          "change": "+1,730",
+          "good": true,
+          "detail": "Rebuilt in September"
+        },
+        {
+          "label": "Black Friday running deals",
+          "before": 0,
+          "now": 1460,
+          "change": "+1,460",
+          "good": true,
+          "detail": "New, 3 Nov"
+        },
+        {
+          "label": "Carbon plate racing shoes guide",
+          "before": 0,
+          "now": 1180,
+          "change": "+1,180",
+          "good": true,
+          "detail": "New, October"
+        },
+        {
+          "label": "Women's trail running shoes",
+          "before": 0,
+          "now": 1350,
+          "change": "+1,350",
+          "good": true,
+          "detail": "New page, 29 Aug"
+        }
+      ],
+      "screenshot": "assets/page_guide-flat-feet.jpg",
+      "screenshot_caption": "The flat feet buying guide (placeholder image)"
+    },
+    {
+      "type": "work",
+      "eyebrow": "Work delivered",
+      "headline": "We published 58 new pages and refreshed 51, and phone pages now load 1.5 seconds faster.",
+      "stats": [
+        {
+          "big": "109",
+          "label": "pages published or updated: 58 new, 51 refreshed"
+        },
+        {
+          "big": "92",
+          "label": "site health score, up from 72"
+        }
+      ],
+      "items": [
+        {
+          "date": "Jul to Aug",
+          "title": "Clean-up after the March move",
+          "page": "86 redirects, 149 titles, sales tracking",
+          "result": "Health score 72 to 92"
+        },
+        {
+          "date": "Sep to Oct",
+          "title": "14 buying and fit guides",
+          "page": "/guides/",
+          "result": "6,050 clicks a month"
+        },
+        {
+          "date": "16 Oct",
+          "title": "Trail shoes page rebuilt",
+          "page": "/running-shoes/trail",
+          "result": "Position 9.8 to 4.6"
+        },
+        {
+          "date": "3 Nov",
+          "title": "Black Friday deals page",
+          "page": "/deals/black-friday",
+          "result": "1,460 clicks"
+        }
+      ],
+      "source_note": "Sample data. Work log from the agency's notes in CrawlRaven."
+    },
+    {
+      "type": "setback",
+      "eyebrow": "Needs improvement",
+      "headline": "Product pages are 19% below October after Google's update. We fix it by rewriting the top 60 in January.",
+      "problem_label": "Product pages",
+      "problem": {
+        "label": "Google clicks, 28 days",
+        "before": "9,800",
+        "now": "7,900",
+        "change": "-19%",
+        "why": "Most product pages use the supplier's description, the same text every other store has."
+      },
+      "action": {
+        "what": "Rewrite the top 60 product pages with fit notes, sizing advice and reviews",
+        "when": "By 15 Jan",
+        "measure": "Product page clicks back to 9,500 per 28 days by 15 Feb"
+      }
+    },
+    {
+      "type": "table",
+      "eyebrow": "Rankings",
+      "headline": "The store now ranks in the top 5 for searches where it sat on page two in June.",
+      "columns": [
+        "Search",
+        "Position before",
+        "Position now",
+        "Clicks now"
+      ],
+      "widths": [
+        4.0,
+        1.8,
+        1.8,
+        1.6
+      ],
+      "rows": [
+        [
+          "running shoe size guide",
+          "9.6",
+          "1.9",
+          "1,480"
+        ],
+        [
+          "best running shoes for flat feet",
+          "14.2",
+          "3.2",
+          "1,120"
+        ],
+        [
+          "carbon plate racing shoes",
+          "18.7",
+          "3.9",
+          "690"
+        ],
+        [
+          "trail running shoes women",
+          "11.3",
+          "4.6",
+          "540"
+        ],
+        [
+          "wide fit running shoes",
+          "21.5",
+          "5.2",
+          "380"
+        ],
+        [
+          "best cushioned running shoes",
+          "7.4",
+          "3.1",
+          "610"
+        ]
+      ],
+      "caption": "Sample data. Search Console via CrawlRaven; June vs 18 Nov to 15 Dec."
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "The next 6 months",
+      "headline": "Over the next six months we win back product pages, grow the guides, then build toward 35,000 clicks a month.",
+      "phases": [
+        {
+          "when": "Jan to Feb",
+          "title": "Win back product pages",
+          "items": [
+            "Rewrite the top 60 products",
+            "Fit notes on every product",
+            "Show customer reviews",
+            "Winter running guides"
+          ]
+        },
+        {
+          "when": "Mar to Apr",
+          "title": "Grow the guides",
+          "items": [
+            "10 new comparison guides",
+            "Spring race season pages",
+            "Links from running blogs",
+            "Refresh the top 20 guides"
+          ]
+        },
+        {
+          "when": "May to Jun",
+          "title": "Build to 35,000",
+          "items": [
+            "Category pages for every terrain",
+            "Size and fit for each brand",
+            "Summer sale hub",
+            "12-month review"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "SEO opportunity report",
+  "cover_title": "Where example.com can grow",
+  "cover_subtitle": "Prepared 15 Jun 2026 from public checks",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; public crawl of example.com; robots.txt and sitemap; Lighthouse mobile tests; Google results for the store's searches",
+  "footer": "example.com  ·  SEO opportunity report  ·  15 Jun 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "slides": [
+    {
+      "type": "statement",
+      "eyebrow": "Summary",
+      "headline": "The shoe range is strong, but slow phone pages and leftovers from the March move hold the store back.",
+      "text": "Two bigger running stores own the buying-guide searches that bring shoppers who are ready to buy.",
+      "tiles": [
+        {
+          "big": "4.6s",
+          "label": "Main content on phones",
+          "sub": "Good is under 2.5 seconds"
+        },
+        {
+          "big": "~2,900",
+          "label": "Extra clicks a month in reach",
+          "sub": "Estimate, searches at positions 4 to 20"
+        },
+        {
+          "big": "38 vs 160",
+          "label": "Buying guides: you vs Northpace",
+          "sub": "The competitor ahead on guide searches"
+        }
+      ],
+      "note": "Open with what works: 860 product pages with Product markup and good prices. Then the two problems and the competitor gap."
+    },
+    {
+      "type": "scorecard",
+      "eyebrow": "Site health",
+      "headline": "The site scores 72 out of 100. Faster pages on phones would raise it to about 82.",
+      "overall": {
+        "big": 72,
+        "label": "Overall score",
+        "sub": "Solid structure and product data. Mobile speed pulls the score down most."
+      },
+      "items": [
+        {
+          "area": "Google access",
+          "score": 80,
+          "finding": "86 of 1,240 URLs (7%) go through two redirects after the March move, and 26 links point to removed shoes."
+        },
+        {
+          "area": "Pages Google can index",
+          "score": 82,
+          "finding": "123 of 150 sampled pages can be indexed. Most of the rest are colour variants marked noindex."
+        },
+        {
+          "area": "Mobile speed",
+          "score": 45,
+          "finding": "Main content shows at 4.6s on phones (good is under 2.5s) and the layout shifts 0.18 as images load."
+        },
+        {
+          "area": "Page titles and content",
+          "score": 56,
+          "finding": "12% of pages share a title, and two pairs of pages compete for the same top-20 search."
+        },
+        {
+          "area": "Structured data",
+          "score": 90,
+          "finding": "Product markup on all 860 product pages. The 38 buying guides have no Article markup."
+        },
+        {
+          "area": "AI search",
+          "score": 90,
+          "finding": "AI crawlers are allowed. There is no llms.txt yet."
+        }
+      ],
+      "note": "Scored 0 to 100 with references/scoring.md. Deductions: access -10 (redirect chains on 7% of URLs), -10 (26 broken links); index = 82% of a 150-page sample; mobile -40 (LCP 4.6s), -15 (CLS 0.18); titles -24 (12% duplicate titles), -20 (two competing pairs); schema -10 (guides without Article); AI -10 (no llms.txt). Overall weighted: access and index x3, mobile and titles x2, schema and AI x1 = 868/12 = 72. Mobile at 100 gives 978/12 = 82. SAMPLE DATA."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Top issues",
+      "headline": "The most costly issue is slow pages on phones, where 71% of the store's shoppers arrive.",
+      "columns": [
+        "Issue",
+        "Severity",
+        "Pages affected",
+        "Fix effort"
+      ],
+      "widths": [
+        4.2,
+        1.4,
+        1.8,
+        1.6
+      ],
+      "rows": [
+        [
+          "Main content loads in 4.6s on phones",
+          {
+            "text": "High",
+            "status": "bad"
+          },
+          "All product and category pages",
+          "2 to 3 weeks"
+        ],
+        [
+          "Two redirects after the March move",
+          {
+            "text": "High",
+            "status": "bad"
+          },
+          "86 URLs",
+          "1 day"
+        ],
+        [
+          "Two pages compete for the same search",
+          {
+            "text": "Medium",
+            "status": "warn"
+          },
+          "2 pairs",
+          "1 week"
+        ],
+        [
+          "Duplicate page titles",
+          {
+            "text": "Medium",
+            "status": "warn"
+          },
+          "149 pages (12%)",
+          "1 week"
+        ],
+        [
+          "Links to removed shoes",
+          {
+            "text": "Low",
+            "status": "warn"
+          },
+          "26 links",
+          "1 day"
+        ],
+        [
+          "Buying guides without Article markup",
+          {
+            "text": "Low",
+            "status": "warn"
+          },
+          "38 guides",
+          "2 days"
+        ]
+      ],
+      "caption": "Sample data. Checks: public crawl of 1,240 sitemap URLs, Lighthouse mobile on 5 page types, 15 Jun 2026."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Competitors",
+      "headline": "Northpace shows up for four times as many searches as example.com, mostly through its buying guides.",
+      "columns": [
+        "Site",
+        "Shows up for",
+        "Pages in sitemap",
+        "Buying guides"
+      ],
+      "widths": [
+        3.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "highlight_row": 0,
+      "rows": [
+        [
+          "example.com",
+          "6,200 searches",
+          "1,240",
+          "38"
+        ],
+        [
+          "northpace.example",
+          "24,800 searches",
+          "3,900",
+          "160"
+        ],
+        [
+          "milesrun.example",
+          "15,100 searches",
+          "2,700",
+          "95"
+        ],
+        [
+          "trailbox.example",
+          "9,400 searches",
+          "1,800",
+          "52"
+        ]
+      ],
+      "caption": "Sample data. Competitor names are made up. Search counts from a keyword tool, US, June 2026."
+    },
+    {
+      "type": "compare",
+      "eyebrow": "Content gaps",
+      "headline": "Competitors have four times as many buying guides and size guides, which is where shoppers compare shoes.",
+      "categories": [
+        "Buying guides",
+        "Shoe reviews",
+        "Size and fit guides",
+        "Shoe comparisons"
+      ],
+      "series": [
+        {
+          "name": "example.com",
+          "values": [
+            38,
+            12,
+            3,
+            6
+          ]
+        },
+        {
+          "name": "northpace.example",
+          "values": [
+            160,
+            210,
+            14,
+            48
+          ]
+        },
+        {
+          "name": "milesrun.example",
+          "values": [
+            95,
+            140,
+            9,
+            31
+          ]
+        }
+      ],
+      "takeaways": [
+        {
+          "change": "4x",
+          "good": false,
+          "label": "Buying guides",
+          "detail": "38 vs 160 at Northpace"
+        },
+        {
+          "change": "11",
+          "good": false,
+          "label": "Size and fit guides",
+          "detail": "Missing guides, e.g. wide feet and half sizes"
+        },
+        {
+          "change": "42",
+          "good": false,
+          "label": "Comparisons",
+          "detail": "Shoe-vs-shoe pages Northpace has and you don't"
+        }
+      ],
+      "caption": "Sample data. Counted from each site's sitemap and page titles."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "The opportunity",
+      "headline": "Moving 41 searches from positions 4 to 20 into the top 3 could add about $7,800 in sales a month (estimate).",
+      "text": "These searches are already shown 186,000 times a month. The store ranks for them, just not high enough to get the clicks.",
+      "tiles": [
+        {
+          "big": "41",
+          "label": "Searches at positions 4 to 20",
+          "sub": "Shown 186,000 times a month"
+        },
+        {
+          "big": "~2,900",
+          "label": "Extra clicks a month",
+          "sub": "Estimate, if they reach the top 3"
+        },
+        {
+          "big": "~65",
+          "label": "Extra orders a month",
+          "sub": "At today's 1.7% rate (estimate)"
+        },
+        {
+          "big": "~$7,800",
+          "label": "Extra sales a month",
+          "sub": "At a $120 average order (estimate)"
+        }
+      ],
+      "note": "Estimate: 2,900 clicks x 1.3 visits per click = 3,770 visits x 1.7% = 64 orders x $120 = $7,700. Rounded. SAMPLE DATA."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Quick wins in 30 days",
+      "headline": "Four fixes in the first month clear the March leftovers and start on phone speed.",
+      "cards": [
+        {
+          "tag": "Week 1",
+          "big": "86",
+          "title": "Remove double redirects",
+          "body": [
+            "Point every old URL straight at its final page",
+            "Update the 26 links to removed shoes"
+          ],
+          "status": "good"
+        },
+        {
+          "tag": "Week 1",
+          "big": "2",
+          "title": "One page per search",
+          "body": [
+            "Pick one page for each competing pair",
+            "Link the other page to it"
+          ],
+          "status": "good"
+        },
+        {
+          "tag": "Weeks 2 to 4",
+          "big": "4.6s",
+          "title": "Faster phone pages",
+          "body": [
+            "Compress and size product images",
+            "Reserve space so the layout stops jumping"
+          ],
+          "status": "warn"
+        },
+        {
+          "tag": "Weeks 3 to 4",
+          "big": "149",
+          "title": "Unique page titles",
+          "body": [
+            "Add colour and model to product titles",
+            "Rewrite category titles around searches"
+          ],
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "90-day plan",
+      "headline": "In 90 days we clean up after the move, speed up phone pages, then build the guides shoppers search for.",
+      "phases": [
+        {
+          "when": "Days 1 to 30",
+          "title": "Clean up and measure",
+          "items": [
+            "Remove double redirects",
+            "Fix links to removed shoes",
+            "Fix duplicate titles",
+            "Check sales tracking in GA4",
+            "Agree target searches"
+          ]
+        },
+        {
+          "when": "Days 31 to 60",
+          "title": "Speed and structure",
+          "items": [
+            "Image and layout fixes on phones",
+            "Article markup on guides",
+            "One page per search",
+            "Add llms.txt",
+            "Report the first results"
+          ]
+        },
+        {
+          "when": "Days 61 to 90",
+          "title": "Close the guide gap",
+          "items": [
+            "6 new buying guides",
+            "4 size and fit guides",
+            "Refresh the top 10 guides",
+            "Links from running blogs",
+            "90-day review"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Next step",
+      "headline": "Start with a 30-minute call, and the redirect fix can be live the same week.",
+      "text": "We walk through this report with your numbers from Search Console and agree the first month.",
+      "steps": [
+        "Book a 30-minute call",
+        "Give us read access to Search Console and GA4",
+        "We start the 30-day quick wins"
+      ],
+      "contact": "hello@agency.example"
+    }
+  ]
+}

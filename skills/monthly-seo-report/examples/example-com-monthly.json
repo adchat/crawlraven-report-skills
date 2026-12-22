@@ -1,0 +1,286 @@
+{
+  "site": "example.com",
+  "client": "Example Running Co.",
+  "period": {
+    "start": "18 Nov 2026",
+    "end": "15 Dec 2026",
+    "compare_start": "21 Oct",
+    "compare_end": "17 Nov",
+    "month": "December 2026"
+  },
+  "agency": "Example SEO Agency",
+  "footer": "example.com  ·  Monthly SEO report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven",
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven. Open with the wins. The setback comes once, near the end, with its fix and a date.",
+  "invoice_summary": "This month: 12 new pages and 8 refreshed, including the Black Friday deals page. Results for 18 Nov to 15 Dec: orders from Google rose from 571 to 702 and sales from $68,500 to $86,300, and the flat feet guide grew its clicks by 70%. Product pages are still 19% below October after Google's update; the rewrite of the top 60 starts in January. Full report: [link to deck].",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "slides": {
+    "highlights": {
+      "headline": "Orders from Google rose 23% to 702 this month, helped by the new Black Friday page and the buying guides.",
+      "wins": [
+        {
+          "big": "702",
+          "label": "Orders from Google",
+          "sub": "Up from 571"
+        },
+        {
+          "big": "$86,300",
+          "label": "Sales from Google",
+          "sub": "Up 26% from $68,500"
+        },
+        {
+          "big": "1,460",
+          "label": "Clicks to the Black Friday page",
+          "sub": "New on 3 Nov"
+        },
+        {
+          "big": "2,110",
+          "label": "Clicks to the flat feet guide",
+          "sub": "Up from 1,240"
+        }
+      ]
+    },
+    "trend": {
+      "headline": "Weekly clicks climbed back every week after Google's November update.",
+      "categories": [
+        "18 Nov",
+        "25 Nov",
+        "2 Dec",
+        "9 Dec"
+      ],
+      "current": [
+        6280,
+        6540,
+        6710,
+        6870
+      ],
+      "previous": [
+        6820,
+        6700,
+        5980,
+        5600
+      ],
+      "current_label": "18 Nov to 15 Dec",
+      "previous_label": "21 Oct to 17 Nov",
+      "kpis": [
+        {
+          "label": "Clicks",
+          "now": "26,400",
+          "before": "25,100",
+          "change": "+5.2%",
+          "good": true
+        },
+        {
+          "label": "Orders from Google",
+          "now": "702",
+          "before": "571",
+          "change": "+22.9%",
+          "good": true
+        },
+        {
+          "label": "Visits that buy",
+          "now": "2.0%",
+          "before": "1.75%",
+          "change": "+0.25 pts",
+          "good": true
+        }
+      ],
+      "callout": "Google's November core update ran 10 to 24 Nov and hit product pages across the shoe market.",
+      "note": "SAMPLE DATA. Weeks start on the date shown."
+    },
+    "goal": {
+      "headline": "At 26,400 clicks a month, the site is ahead of the straight line to 35,000 a month by June 2027.",
+      "categories": [
+        "25 Aug",
+        "22 Sep",
+        "20 Oct",
+        "17 Nov",
+        "15 Dec"
+      ],
+      "actual": [
+        21600,
+        23900,
+        26800,
+        25100,
+        26400
+      ],
+      "on_track": [
+        20947,
+        22220,
+        23494,
+        24767,
+        26041
+      ],
+      "goal_value": 35000,
+      "goal_label": "Goal: 35,000 clicks a month",
+      "start_value": 18400,
+      "now_value": 26400,
+      "on_track_value": 26041,
+      "actual_label": "Clicks in 28 days",
+      "goal_date": "Jun 2027",
+      "example": true,
+      "caption": "Up 43% since the 28 days before we started (18,400). Half of the way from the start to the goal.",
+      "note": "EXAMPLE GOAL and SAMPLE DATA. Each point is a 28-day block ending on the date shown; the straight line runs from 18,400 on 30 Jun to 35,000 on 30 Jun 2027."
+    },
+    "grew": {
+      "headline": "Five pages added 3,730 clicks between them, led by the new Black Friday page and the flat feet guide.",
+      "before_label": "21 Oct to 17 Nov",
+      "now_label": "18 Nov to 15 Dec",
+      "pages": [
+        {
+          "label": "Black Friday running deals",
+          "before": 120,
+          "now": 1460,
+          "change": "+1,340",
+          "detail": "New page, live 3 Nov"
+        },
+        {
+          "label": "Best running shoes for flat feet",
+          "before": 1240,
+          "now": 2110,
+          "change": "+870",
+          "detail": "Rebuilt in September"
+        },
+        {
+          "label": "Running shoe size guide",
+          "before": 2050,
+          "now": 2640,
+          "change": "+590",
+          "detail": "Position 2.8 to 1.9"
+        },
+        {
+          "label": "Carbon plate racing shoes guide",
+          "before": 640,
+          "now": 1180,
+          "change": "+540",
+          "detail": "New in October"
+        },
+        {
+          "label": "Women's trail running shoes",
+          "before": 960,
+          "now": 1350,
+          "change": "+390",
+          "detail": "Rebuilt with filters on 16 Oct"
+        }
+      ],
+      "screenshot": "assets/page_guide-flat-feet.jpg",
+      "screenshot_caption": "The flat feet buying guide (placeholder image)"
+    },
+    "rankings": {
+      "headline": "17 more top searches reached Google's first page, and the racing shoes guide moved from 8.4 to 3.9.",
+      "stat": {
+        "big": "+17",
+        "label": "top searches on page one",
+        "sub": "168 of 300 now, 151 last month"
+      },
+      "queries": [
+        {
+          "label": "carbon plate racing shoes",
+          "before": 8.4,
+          "now": 3.9
+        },
+        {
+          "label": "best running shoes for flat feet",
+          "before": 6.1,
+          "now": 3.2
+        },
+        {
+          "label": "trail running shoes women",
+          "before": 9.8,
+          "now": 4.6
+        },
+        {
+          "label": "running shoe deals",
+          "before": 24.0,
+          "now": 7.1
+        }
+      ]
+    },
+    "shipped": {
+      "headline": "We published 12 new pages and refreshed 8, and the Black Friday page brought 1,460 clicks.",
+      "source_note": "Sample data. Work log from the agency's notes in CrawlRaven.",
+      "stats": [
+        {
+          "big": "20",
+          "label": "pages published or refreshed: 12 new, 8 refreshed"
+        },
+        {
+          "big": "60",
+          "label": "product pages queued for rewriting"
+        }
+      ],
+      "items": [
+        {
+          "date": "3 Nov",
+          "title": "Black Friday running deals",
+          "page": "/deals/black-friday",
+          "result": "1,460 clicks"
+        },
+        {
+          "date": "19 Nov",
+          "title": "Winter running shoes guide",
+          "page": "/guides/winter-running-shoes",
+          "result": "Shown 38K times"
+        },
+        {
+          "date": "26 Nov",
+          "title": "Size guide refreshed",
+          "page": "/size-guide",
+          "result": "2,640 clicks"
+        },
+        {
+          "date": "4 Dec",
+          "title": "Half sizes explained",
+          "page": "/guides/half-sizes",
+          "result": "Position 6.4"
+        }
+      ]
+    },
+    "fix": {
+      "headline": "Product pages are 19% below October after Google's update. We fix it by rewriting the top 60 product pages.",
+      "problem": {
+        "label": "Product page clicks, 28 days",
+        "before": "9,800",
+        "now": "7,900",
+        "change": "-19%",
+        "why": "Most product pages use the supplier's description, word for word, like every other store selling the same shoe."
+      },
+      "action": {
+        "what": "Rewrite the top 60 product pages with fit notes, sizing advice and real reviews",
+        "when": "15 Jan",
+        "measure": "Product page clicks back to 9,500 per 28 days by 15 Feb"
+      }
+    },
+    "next": {
+      "headline": "Next month we rewrite the top product pages, publish winter guides and refresh the trail page.",
+      "actions": [
+        {
+          "title": "Rewrite the top 60 product pages",
+          "why": "Win back clicks lost in the update",
+          "when": "By 15 Jan"
+        },
+        {
+          "title": "Three new winter running guides",
+          "why": "Searches peak in January",
+          "when": "By 8 Jan"
+        },
+        {
+          "title": "Turn the Black Friday page into a sale hub",
+          "why": "Keep its links for January sales",
+          "when": "By 2 Jan"
+        }
+      ]
+    }
+  }
+}

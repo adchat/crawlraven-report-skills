@@ -1,0 +1,337 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "AI search visibility report",
+  "cover_title": "How AI search sends you shoppers",
+  "cover_subtitle": "18 Nov to 15 Dec 2026 vs 21 Oct to 17 Nov",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console generative AI report and GA4 via CrawlRaven; public checks of robots.txt and llms.txt",
+  "footer": "example.com  ·  AI search visibility report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "18 Nov 2026",
+    "end": "15 Dec 2026",
+    "compare_start": "21 Oct",
+    "compare_end": "17 Nov"
+  },
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "AI search in numbers",
+      "headline": "Google's AI answers sent 3,180 clicks this month, 12% of all Google clicks, up from 2,640.",
+      "wins": [
+        {
+          "big": "3,180",
+          "label": "Clicks from Google's AI answers",
+          "sub": "Up 20% from 2,640"
+        },
+        {
+          "big": "412K",
+          "label": "Times shown in AI answers",
+          "sub": "Up from 338K"
+        },
+        {
+          "big": "1,460",
+          "label": "Visits from AI assistants",
+          "sub": "ChatGPT, Gemini, Perplexity and others"
+        },
+        {
+          "big": "41",
+          "label": "Orders from AI assistants",
+          "sub": "$5,000 in sales"
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "eyebrow": "Clicks from Google's AI answers",
+      "headline": "Weekly clicks from AI answers grew from about 560 in September to about 850 in December.",
+      "categories": [
+        "22 Sep",
+        "29 Sep",
+        "6 Oct",
+        "13 Oct",
+        "20 Oct",
+        "27 Oct",
+        "3 Nov",
+        "10 Nov",
+        "17 Nov",
+        "24 Nov",
+        "1 Dec",
+        "8 Dec"
+      ],
+      "current": [
+        552,
+        571,
+        590,
+        618,
+        640,
+        662,
+        671,
+        667,
+        702,
+        768,
+        815,
+        895
+      ],
+      "metric_label": "AI answer clicks per week",
+      "current_label": "Weeks starting",
+      "kpis": [
+        {
+          "label": "AI answer clicks, 28 days",
+          "now": "3,180",
+          "change": "+20%",
+          "good": true
+        },
+        {
+          "label": "Share of Google clicks",
+          "now": "12%",
+          "change": "from 10.5%",
+          "good": true
+        },
+        {
+          "label": "Times shown",
+          "now": "412K",
+          "change": "+22%",
+          "good": true
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Pages AI answers send clicks to",
+      "headline": "AI answers mostly send shoppers to the buying guides, led by the flat feet guide with 610 clicks.",
+      "columns": [
+        "Page",
+        "AI answer clicks",
+        "Times shown",
+        "Change"
+      ],
+      "widths": [
+        4.0,
+        1.8,
+        1.6,
+        1.4
+      ],
+      "rows": [
+        [
+          "Flat feet buying guide",
+          "610",
+          "58,900",
+          {
+            "text": "+44%",
+            "status": "good"
+          }
+        ],
+        [
+          "Size guide",
+          "540",
+          "71,200",
+          {
+            "text": "+12%",
+            "status": "good"
+          }
+        ],
+        [
+          "Carbon plate racing shoes guide",
+          "380",
+          "39,400",
+          {
+            "text": "+61%",
+            "status": "good"
+          }
+        ],
+        [
+          "Half sizes explained",
+          "210",
+          "22,800",
+          {
+            "text": "New",
+            "status": "good"
+          }
+        ],
+        [
+          "Winter running shoes guide",
+          "190",
+          "26,100",
+          {
+            "text": "New",
+            "status": "good"
+          }
+        ],
+        [
+          "Product pages (all)",
+          "240",
+          "61,300",
+          {
+            "text": "-18%",
+            "status": "bad"
+          }
+        ]
+      ],
+      "caption": "Sample data. Search Console generative AI report via CrawlRaven."
+    },
+    {
+      "type": "compare",
+      "eyebrow": "AI assistants",
+      "headline": "ChatGPT sent 890 visits, more than all other assistants together, and its visitors bought at 3.4%.",
+      "categories": [
+        "ChatGPT",
+        "Gemini",
+        "Perplexity",
+        "Copilot",
+        "Claude"
+      ],
+      "series": [
+        {
+          "name": "18 Nov to 15 Dec",
+          "values": [
+            890,
+            260,
+            180,
+            90,
+            40
+          ]
+        },
+        {
+          "name": "21 Oct to 17 Nov",
+          "values": [
+            610,
+            220,
+            120,
+            80,
+            20
+          ]
+        }
+      ],
+      "number_format": "#,##0",
+      "takeaways": [
+        {
+          "change": "+46%",
+          "good": true,
+          "label": "ChatGPT",
+          "detail": "610 to 890 visits, 30 orders"
+        },
+        {
+          "change": "+50%",
+          "good": true,
+          "label": "Perplexity",
+          "detail": "120 to 180 visits"
+        },
+        {
+          "change": "3.4%",
+          "good": true,
+          "label": "ChatGPT visitors who buy",
+          "detail": "vs 2.0% from Google search"
+        }
+      ],
+      "caption": "Sample data. GA4 visits by source via CrawlRaven."
+    },
+    {
+      "type": "table",
+      "eyebrow": "AI readiness checks",
+      "headline": "AI tools can read the whole site, and the guides answer the questions shoppers ask them.",
+      "columns": [
+        "Check",
+        "What we found",
+        "Status"
+      ],
+      "widths": [
+        2.6,
+        5.4,
+        1.2
+      ],
+      "rows": [
+        [
+          "AI crawlers allowed",
+          "GPTBot, ClaudeBot, PerplexityBot and Google-Extended can all read the site",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "llms.txt",
+          "Live at example.com/llms.txt, listing the guides and size help",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Quick answer on guides",
+          "14 of 14 guides open with a short answer",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Product pages",
+          "Supplier text, no fit notes, reviews hidden",
+          {
+            "text": "Fix",
+            "status": "warn"
+          }
+        ]
+      ],
+      "caption": "Sample data. Public checks on 15 Dec."
+    },
+    {
+      "type": "setback",
+      "eyebrow": "Needs improvement",
+      "headline": "AI answers rarely send shoppers to product pages, which lost 18% of their AI clicks this month.",
+      "problem": {
+        "label": "AI answer clicks to product pages",
+        "before": "290",
+        "now": "240",
+        "change": "-18%",
+        "why": "Product pages repeat the supplier's text, so AI answers quote the stores that add fit notes and reviews."
+      },
+      "action": {
+        "what": "Add fit notes, sizing advice and customer reviews to the top 60 product pages",
+        "when": "By 15 Jan",
+        "measure": "AI answer clicks to product pages above 350 by 15 Feb"
+      }
+    },
+    {
+      "type": "actions",
+      "eyebrow": "Next month",
+      "headline": "Next month we fix product pages, add comparison guides and track shopper questions.",
+      "actions": [
+        {
+          "title": "Fit notes and reviews on the top 60 products",
+          "why": "Give AI answers something to quote",
+          "when": "By 15 Jan"
+        },
+        {
+          "title": "Five shoe-vs-shoe comparison guides",
+          "why": "Shoppers ask AI to compare models",
+          "when": "By 31 Jan"
+        },
+        {
+          "title": "Track 20 shopper questions in ChatGPT",
+          "why": "See which answers name the store",
+          "when": "Monthly"
+        },
+        {
+          "title": "Add the guides to llms.txt as they go live",
+          "why": "Keep the file current",
+          "when": "Ongoing"
+        }
+      ]
+    }
+  ]
+}

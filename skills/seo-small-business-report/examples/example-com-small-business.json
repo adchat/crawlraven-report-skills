@@ -1,0 +1,278 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Your monthly website report",
+  "cover_title": "Your website this month",
+  "cover_subtitle": "18 Nov to 15 Dec 2026",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console, GA4 and Google Business Profile via CrawlRaven",
+  "footer": "example.com  ·  Your monthly website report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "18 Nov 2026",
+    "end": "15 Dec 2026"
+  },
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "How many people found you",
+      "headline": "Google sent 26,400 people to your website this month, and 702 of them bought something.",
+      "wins": [
+        {
+          "big": "26,400",
+          "label": "Visits from Google",
+          "sub": "1,300 more than last month"
+        },
+        {
+          "big": "702",
+          "label": "Orders",
+          "sub": "Up from 571"
+        },
+        {
+          "big": "$86,300",
+          "label": "Sales",
+          "sub": "From visitors who came from Google"
+        },
+        {
+          "big": "214",
+          "label": "Calls and directions to the shop",
+          "sub": "From your Google listing"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Searches that found you",
+      "headline": "Most people found you by searching for a type of shoe, and 1,180 searched for your Riverton shop.",
+      "columns": [
+        "What people typed into Google",
+        "Visits",
+        "Times you showed up",
+        "Where you appear"
+      ],
+      "widths": [
+        3.8,
+        1.3,
+        2.0,
+        1.9
+      ],
+      "highlight_row": 0,
+      "rows": [
+        [
+          "running shoe store riverton",
+          "1,180",
+          "3,900",
+          "Top of page one"
+        ],
+        [
+          "running shoe size guide",
+          "1,480",
+          "31,000",
+          "Top of page one"
+        ],
+        [
+          "best running shoes for flat feet",
+          "1,120",
+          "36,200",
+          "Page one"
+        ],
+        [
+          "running shoe deals",
+          "980",
+          "41,500",
+          "Page one"
+        ],
+        [
+          "example running co",
+          "4,880",
+          "6,100",
+          "Top of page one"
+        ],
+        [
+          "carbon plate racing shoes",
+          "690",
+          "24,800",
+          "Page one"
+        ],
+        [
+          "trail running shoes women",
+          "540",
+          "28,300",
+          "Page one"
+        ],
+        [
+          "wide fit running shoes",
+          "380",
+          "17,900",
+          "Page one"
+        ]
+      ],
+      "caption": "Sample data. Riverton is a made-up town."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Leads",
+      "headline": "Your Google listing brought 214 calls and direction requests, and the online shop took 702 orders.",
+      "cards": [
+        {
+          "tag": "Online shop",
+          "big": "702",
+          "title": "Orders from Google visitors",
+          "body": [
+            "Up from 571 last month",
+            "Black Friday week was the busiest",
+            "Average order $123"
+          ],
+          "status": "good"
+        },
+        {
+          "tag": "Riverton shop",
+          "big": "214",
+          "title": "Calls and directions",
+          "body": [
+            "132 direction requests",
+            "82 phone calls",
+            "Up from 168 last month"
+          ],
+          "status": "good"
+        },
+        {
+          "tag": "Reviews",
+          "big": "4.8",
+          "title": "Google rating",
+          "body": [
+            "312 reviews on your listing",
+            "19 new this month",
+            "Reply to the 3 waiting"
+          ],
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "eyebrow": "Top pages people visited",
+      "headline": "Your new Black Friday page went from almost nothing to 1,460 visits, and the size guide grew again.",
+      "before_label": "Last month",
+      "now_label": "This month",
+      "pages": [
+        {
+          "label": "Size guide",
+          "before": 2050,
+          "now": 2640,
+          "change": "+590",
+          "good": true,
+          "detail": "The most visited guide"
+        },
+        {
+          "label": "Flat feet buying guide",
+          "before": 1240,
+          "now": 2110,
+          "change": "+870",
+          "good": true,
+          "detail": "Rebuilt in September"
+        },
+        {
+          "label": "Black Friday deals",
+          "before": 120,
+          "now": 1460,
+          "change": "+1,340",
+          "good": true,
+          "detail": "New, 3 Nov"
+        },
+        {
+          "label": "Women's trail shoes",
+          "before": 960,
+          "now": 1350,
+          "change": "+390",
+          "good": true,
+          "detail": "Rebuilt in October"
+        },
+        {
+          "label": "Racing shoes guide",
+          "before": 640,
+          "now": 1180,
+          "change": "+540",
+          "good": true,
+          "detail": "New in October"
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "eyebrow": "What we did",
+      "headline": "We added 12 new pages and updated 8, including the Black Friday page and a guide to half sizes.",
+      "stats": [
+        {
+          "big": "20",
+          "label": "pages added or updated this month"
+        },
+        {
+          "big": "19",
+          "label": "new Google reviews for the shop"
+        }
+      ],
+      "items": [
+        {
+          "date": "3 Nov",
+          "title": "Black Friday deals page",
+          "page": "/deals/black-friday",
+          "result": "1,460 visits"
+        },
+        {
+          "date": "19 Nov",
+          "title": "Winter running shoes guide",
+          "page": "/guides/winter-running-shoes",
+          "result": "Showed up 38,000 times"
+        },
+        {
+          "date": "26 Nov",
+          "title": "Size guide updated",
+          "page": "/size-guide",
+          "result": "2,640 visits"
+        },
+        {
+          "date": "4 Dec",
+          "title": "Half sizes explained",
+          "page": "/guides/half-sizes",
+          "result": "New, on page one"
+        }
+      ],
+      "source_note": "Sample data."
+    },
+    {
+      "type": "actions",
+      "eyebrow": "What's next",
+      "headline": "Next month we improve the shoe pages, add winter guides and reply to every new review.",
+      "actions": [
+        {
+          "title": "Rewrite the 60 most visited shoe pages",
+          "why": "They lost visits after Google's November update",
+          "when": "By 15 Jan"
+        },
+        {
+          "title": "Three winter running guides",
+          "why": "People search for these in January",
+          "when": "By 8 Jan"
+        },
+        {
+          "title": "Reply to new Google reviews each week",
+          "why": "Replies help the shop show up nearby",
+          "when": "Every Monday"
+        }
+      ]
+    }
+  ]
+}

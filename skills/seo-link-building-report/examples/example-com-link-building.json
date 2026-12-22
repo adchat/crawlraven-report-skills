@@ -1,0 +1,355 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Link building report",
+  "cover_title": "Links earned this month",
+  "cover_subtitle": "18 Nov to 15 Dec 2026 vs 21 Oct to 17 Nov",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; CrawlRaven link checks; Google Search Console via CrawlRaven; the agency's outreach log",
+  "footer": "example.com  ·  Link building report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "18 Nov 2026",
+    "end": "15 Dec 2026",
+    "compare_start": "21 Oct",
+    "compare_end": "17 Nov"
+  },
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "New links",
+      "headline": "11 new links to example.com went live on 10 running sites this month, and all 11 were still live on 15 Dec.",
+      "wins": [
+        {
+          "big": "11",
+          "label": "New links",
+          "sub": "On 10 different sites"
+        },
+        {
+          "big": "9",
+          "label": "Links that help rankings",
+          "sub": "2 are marked nofollow or sponsored"
+        },
+        {
+          "big": "4",
+          "label": "From shoe reviews",
+          "sub": "Reviewers linking to the product"
+        },
+        {
+          "big": "281",
+          "label": "Sites linking to you",
+          "sub": "Up from 262 last month"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Best links",
+      "headline": "The best links come from running blogs that review shoes, and four point straight to the guides.",
+      "columns": [
+        "Linking page",
+        "Live",
+        "Site authority",
+        "Link text",
+        "Points to",
+        "Link type"
+      ],
+      "widths": [
+        3.2,
+        0.8,
+        1.2,
+        2.2,
+        2.0,
+        1.2
+      ],
+      "rows": [
+        [
+          "weekendrunner.example: Best shoes for flat feet, tested",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "52",
+          "flat feet guide",
+          "Flat feet guide",
+          "Followed"
+        ],
+        [
+          "trailtalk.example: Women's trail shoe roundup",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "47",
+          "Example Running Co.",
+          "Women's trail shoes",
+          "Followed"
+        ],
+        [
+          "marathonplans.example: Racing shoe guide",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "44",
+          "carbon plate racing shoes",
+          "Racing shoes guide",
+          "Followed"
+        ],
+        [
+          "runclubnews.example: Holiday gift guide",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "39",
+          "running shoe deals",
+          "Deals page",
+          "Sponsored"
+        ],
+        [
+          "podiatrytips.example: Choosing shoes for flat feet",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "51",
+          "this buying guide",
+          "Flat feet guide",
+          "Followed"
+        ],
+        [
+          "5kweekly.example: How to measure your feet",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "33",
+          "size guide",
+          "Size guide",
+          "Followed"
+        ],
+        [
+          "ultrarunning.example: Gear list",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "41",
+          "example.com",
+          "Homepage",
+          "Nofollow"
+        ],
+        [
+          "parkrunfans.example: Local shops we like",
+          {
+            "text": "Yes",
+            "status": "good"
+          },
+          "28",
+          "Riverton running shop",
+          "Store page",
+          "Followed"
+        ]
+      ],
+      "caption": "Sample data. Site names are made up. Authority is a 0 to 100 score from a link tool."
+    },
+    {
+      "type": "compare",
+      "eyebrow": "Link quality",
+      "headline": "9 of the 11 links help rankings; one partner marked its link nofollow and one is a paid placement.",
+      "categories": [
+        "Followed",
+        "Nofollow",
+        "Sponsored"
+      ],
+      "series": [
+        {
+          "name": "Links",
+          "values": [
+            9,
+            1,
+            1
+          ]
+        }
+      ],
+      "number_format": "0",
+      "takeaways": [
+        {
+          "change": "9",
+          "good": true,
+          "label": "Followed",
+          "detail": "Pass full credit to your pages"
+        },
+        {
+          "change": "1",
+          "good": null,
+          "label": "Nofollow",
+          "detail": "Ultra running gear list"
+        },
+        {
+          "change": "1",
+          "good": null,
+          "label": "Sponsored",
+          "detail": "Gift guide, paid and labelled"
+        },
+        {
+          "change": "0",
+          "good": true,
+          "label": "Lost",
+          "detail": "All 11 still live on 15 Dec"
+        }
+      ],
+      "caption": "Sample data."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Pages that got links",
+      "headline": "The flat feet guide got three links this month, and its clicks from Google grew 70%.",
+      "columns": [
+        "Page",
+        "New links",
+        "Times shown in Google",
+        "Clicks",
+        "Average position"
+      ],
+      "widths": [
+        3.4,
+        1.2,
+        2.0,
+        1.2,
+        1.6
+      ],
+      "rows": [
+        [
+          "Flat feet buying guide",
+          "3",
+          "36,200",
+          "2,110",
+          "3.2"
+        ],
+        [
+          "Women's trail running shoes",
+          "2",
+          "28,300",
+          "1,350",
+          "4.6"
+        ],
+        [
+          "Carbon plate racing shoes guide",
+          "2",
+          "24,800",
+          "1,180",
+          "3.9"
+        ],
+        [
+          "Size guide",
+          "1",
+          "31,000",
+          "2,640",
+          "1.9"
+        ],
+        [
+          "Deals page",
+          "1",
+          "41,500",
+          "1,460",
+          "7.1"
+        ],
+        [
+          "Homepage and store page",
+          "2",
+          "9,900",
+          "5,140",
+          "1.2"
+        ]
+      ],
+      "caption": "Sample data. Search Console via CrawlRaven, 18 Nov to 15 Dec."
+    },
+    {
+      "type": "trend",
+      "eyebrow": "Linking sites",
+      "headline": "Sites linking to example.com grew from 182 in June to 281 today.",
+      "metric_label": "Sites linking to example.com",
+      "categories": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "current": [
+        182,
+        190,
+        204,
+        221,
+        240,
+        262,
+        281
+      ],
+      "current_label": "End of month",
+      "kpis": [
+        {
+          "label": "Sites linking",
+          "now": "281",
+          "change": "+99 since June",
+          "good": true
+        },
+        {
+          "label": "New this month",
+          "now": "19",
+          "change": "11 from our outreach",
+          "good": true
+        },
+        {
+          "label": "Lost this month",
+          "now": "0",
+          "change": "",
+          "good": true
+        }
+      ],
+      "callout": "The other 8 new sites linked without being asked, mostly to the size guide."
+    },
+    {
+      "type": "actions",
+      "eyebrow": "What's next",
+      "headline": "Next month we aim links at the product pages, follow up on the nofollow link and pitch winter gear roundups.",
+      "actions": [
+        {
+          "title": "Pitch 15 shoe reviewers",
+          "why": "Links to product pages help them recover",
+          "when": "By 15 Jan"
+        },
+        {
+          "title": "Ask the ultra running blog to drop nofollow",
+          "why": "It was an editorial mention, not an ad",
+          "when": "By 22 Dec"
+        },
+        {
+          "title": "Winter gear roundups",
+          "why": "Running blogs publish them in January",
+          "when": "By 8 Jan"
+        },
+        {
+          "title": "Riverton shop in local guides",
+          "why": "Helps the shop show up nearby",
+          "when": "January"
+        }
+      ]
+    }
+  ]
+}

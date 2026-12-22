@@ -1,0 +1,268 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Site migration report",
+  "cover_title": "How the move to example.com went",
+  "cover_subtitle": "Moved from example.net on 3 Mar 2026  ·  3 Feb to 2 Mar vs 16 Mar to 12 Apr",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven; CrawlRaven site audits before and after; redirect checks of the old URLs",
+  "footer": "example.com  ·  Site migration report  ·  Apr 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "16 Mar 2026",
+    "end": "12 Apr 2026",
+    "compare_start": "3 Feb",
+    "compare_end": "2 Mar"
+  },
+  "slides": [
+    {
+      "type": "statement",
+      "eyebrow": "The result",
+      "headline": "Six weeks after the move, Google clicks are back to the old level, and only product pages are still behind.",
+      "text": "The store moved from example.net to example.com on 3 Mar 2026, with a new shop platform and new URLs.",
+      "tiles": [
+        {
+          "big": "99%",
+          "label": "Weekly clicks vs before",
+          "sub": "4,470 in the week of 6 Apr vs 4,475 a week before"
+        },
+        {
+          "big": "398 of 412",
+          "label": "Old URLs go straight to the new page",
+          "sub": "14 still go through two redirects"
+        },
+        {
+          "big": "1,186",
+          "label": "Pages in Google",
+          "sub": "Of 1,240 in the new sitemap"
+        },
+        {
+          "big": "-4%",
+          "label": "Orders from Google",
+          "sub": "352 before, 338 after"
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "eyebrow": "Google clicks",
+      "headline": "Clicks dipped by a fifth in the two weeks after the move and climbed back by early April.",
+      "metric_label": "Google clicks per week",
+      "categories": [
+        "26 Jan",
+        "2 Feb",
+        "9 Feb",
+        "16 Feb",
+        "23 Feb",
+        "2 Mar",
+        "9 Mar",
+        "16 Mar",
+        "23 Mar",
+        "30 Mar",
+        "6 Apr"
+      ],
+      "current": [
+        4350,
+        4420,
+        4510,
+        4460,
+        4510,
+        3610,
+        3520,
+        3880,
+        4090,
+        4260,
+        4470
+      ],
+      "current_label": "Weeks starting",
+      "kpis": [
+        {
+          "label": "Clicks, 28 days",
+          "now": "16,700",
+          "change": "-6.7% vs 17,900",
+          "good": false
+        },
+        {
+          "label": "Lowest week",
+          "now": "3,520",
+          "change": "Week of 9 Mar",
+          "good": null
+        },
+        {
+          "label": "Latest week",
+          "now": "4,470",
+          "change": "99% of before",
+          "good": true
+        }
+      ],
+      "note": "Before = 3 Feb to 2 Mar (17,900 clicks). After = 16 Mar to 12 Apr (16,700). The move week (2 Mar) and the week after are left out of both. SAMPLE DATA."
+    },
+    {
+      "type": "compare",
+      "eyebrow": "Pages before and after",
+      "headline": "Buying guides came through the move with more clicks, while product pages lost 15%.",
+      "categories": [
+        "Category pages",
+        "Product pages",
+        "Buying guides",
+        "Size guide"
+      ],
+      "series": [
+        {
+          "name": "16 Mar to 12 Apr",
+          "values": [
+            5900,
+            6300,
+            3880,
+            620
+          ]
+        },
+        {
+          "name": "3 Feb to 2 Mar",
+          "values": [
+            6100,
+            7400,
+            3700,
+            700
+          ]
+        }
+      ],
+      "number_format": "#,##0",
+      "takeaways": [
+        {
+          "change": "+5%",
+          "good": true,
+          "label": "Buying guides",
+          "detail": "3,700 to 3,880 clicks"
+        },
+        {
+          "change": "-3%",
+          "good": null,
+          "label": "Category pages",
+          "detail": "6,100 to 5,900 clicks"
+        },
+        {
+          "change": "-15%",
+          "good": false,
+          "label": "Product pages",
+          "detail": "7,400 to 6,300 clicks"
+        }
+      ],
+      "caption": "Sample data. Google clicks per 28 days by page type."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Migration checks",
+      "headline": "Redirects, the sitemap and the change of address are in place; two checks still need work.",
+      "columns": [
+        "Check",
+        "What we found",
+        "Status"
+      ],
+      "widths": [
+        2.6,
+        5.4,
+        1.2
+      ],
+      "rows": [
+        [
+          "Redirects",
+          "398 of 412 old URLs go straight to the new page; 14 go through two redirects",
+          {
+            "text": "Fix",
+            "status": "warn"
+          }
+        ],
+        [
+          "Old URLs in Google",
+          "31 example.net pages still show in Google, all redirecting",
+          {
+            "text": "Watch",
+            "status": "warn"
+          }
+        ],
+        [
+          "Sitemap",
+          "1,240 URLs submitted; 1,186 in Google",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Change of address",
+          "Filed in Search Console on 3 Mar",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Product markup",
+          "Product details on all 860 product pages",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ]
+      ],
+      "caption": "Sample data. Redirects tested from the old URL list; site audits on 1 Mar and 6 Apr."
+    },
+    {
+      "type": "setback",
+      "eyebrow": "Needs improvement",
+      "headline": "Product pages are 15% behind, because 46 discontinued shoes now redirect to the homepage.",
+      "problem": {
+        "label": "Product page clicks, 28 days",
+        "before": "7,400",
+        "now": "6,300",
+        "change": "-15%",
+        "why": "46 old product URLs for discontinued shoes send shoppers to the homepage, so Google treats them as gone."
+      },
+      "action": {
+        "what": "Point each discontinued shoe at its closest category or the newer model",
+        "when": "By 21 Apr",
+        "measure": "Product page clicks back above 7,000 per 28 days by 19 May"
+      }
+    },
+    {
+      "type": "actions",
+      "eyebrow": "Recovery plan",
+      "headline": "Next we fix the last redirects, re-point discontinued shoes and check again on 19 May.",
+      "actions": [
+        {
+          "title": "Fix the 14 double redirects",
+          "why": "Each extra hop slows Google and shoppers",
+          "when": "By 17 Apr"
+        },
+        {
+          "title": "Re-point 46 discontinued shoes",
+          "why": "Send them to the closest category, not the homepage",
+          "when": "By 21 Apr"
+        },
+        {
+          "title": "Keep example.net redirects for at least a year",
+          "why": "Old links and bookmarks keep working",
+          "when": "Ongoing"
+        },
+        {
+          "title": "Second check of clicks and pages in Google",
+          "why": "Confirm product pages recovered",
+          "when": "19 May"
+        }
+      ]
+    }
+  ]
+}

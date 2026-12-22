@@ -1,0 +1,304 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Content audit report",
+  "cover_title": "Which guides to keep, refresh or merge",
+  "cover_subtitle": "214 blog posts and guides  ·  15 Sep to 13 Dec 2026 vs 17 Jun to 14 Sep",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console via CrawlRaven; CrawlRaven page and search mapping; sitemap update dates",
+  "footer": "example.com  ·  Content audit report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "15 Sep 2026",
+    "end": "13 Dec 2026",
+    "compare_start": "17 Jun",
+    "compare_end": "14 Sep"
+  },
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "The audit",
+      "headline": "Of 214 blog posts and guides, 61 are losing clicks and haven't been updated in six months or more.",
+      "wins": [
+        {
+          "big": "214",
+          "label": "Posts and guides checked",
+          "sub": "Every page under /blog and /guides"
+        },
+        {
+          "big": "61",
+          "label": "Losing clicks, not updated",
+          "sub": "Last update before June"
+        },
+        {
+          "big": "9",
+          "label": "Pairs competing for one search",
+          "sub": "Two pages split the clicks"
+        },
+        {
+          "big": "38",
+          "label": "No clicks in 90 days",
+          "sub": "Mostly old news posts"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "eyebrow": "Pages losing clicks",
+      "headline": "The 2024 marathon shoes guide lost half its clicks, the biggest drop among guides not updated since spring.",
+      "categories": [
+        "Best marathon shoes 2024",
+        "How to choose running shoes",
+        "Running shoe drop explained",
+        "Barefoot running guide",
+        "Best running socks"
+      ],
+      "series": [
+        {
+          "name": "15 Sep to 13 Dec",
+          "values": [
+            1040,
+            880,
+            410,
+            230,
+            150
+          ]
+        },
+        {
+          "name": "17 Jun to 14 Sep",
+          "values": [
+            2090,
+            1120,
+            520,
+            340,
+            210
+          ]
+        }
+      ],
+      "number_format": "#,##0",
+      "takeaways": [
+        {
+          "change": "-1,050",
+          "good": false,
+          "label": "Best marathon shoes 2024",
+          "detail": "Last updated Mar 2025"
+        },
+        {
+          "change": "-240",
+          "good": false,
+          "label": "How to choose running shoes",
+          "detail": "Last updated Jan 2026"
+        },
+        {
+          "change": "-110",
+          "good": false,
+          "label": "Barefoot running guide",
+          "detail": "Last updated Nov 2025"
+        }
+      ],
+      "caption": "Sample data. Google clicks per 90 days."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "What we found",
+      "headline": "Old year-in-title guides, overlapping posts and news that no longer matters account for most of the waste.",
+      "cards": [
+        {
+          "tag": "Refresh",
+          "title": "Dated buying guides",
+          "body": [
+            "17 guides still say 2024 or 2025",
+            "Shoes listed are sold out",
+            "Google prefers this year's lists"
+          ],
+          "status": "warn"
+        },
+        {
+          "tag": "Merge",
+          "title": "Posts competing for one search",
+          "body": [
+            "9 pairs, e.g. two heel drop posts",
+            "Each gets half the clicks",
+            "One strong page wins more"
+          ],
+          "status": "bad"
+        },
+        {
+          "tag": "Redirect or remove",
+          "title": "Old news posts",
+          "body": [
+            "38 posts with no clicks in 90 days",
+            "Store events from 2023",
+            "They dilute the blog"
+          ],
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Decisions",
+      "headline": "We refresh five guides, merge two pairs and keep the size guide as it is.",
+      "columns": [
+        "Page",
+        "Clicks before → now",
+        "Last updated",
+        "Decision"
+      ],
+      "widths": [
+        3.8,
+        1.9,
+        1.4,
+        1.4
+      ],
+      "rows": [
+        [
+          "Best marathon shoes 2024",
+          "2,090 → 1,040",
+          "Mar 2025",
+          {
+            "text": "Refresh",
+            "status": "warn"
+          }
+        ],
+        [
+          "How to choose running shoes",
+          "1,120 → 880",
+          "Jan 2026",
+          {
+            "text": "Refresh",
+            "status": "warn"
+          }
+        ],
+        [
+          "Running shoe drop explained",
+          "520 → 410",
+          "Feb 2026",
+          {
+            "text": "Refresh",
+            "status": "warn"
+          }
+        ],
+        [
+          "Barefoot running guide",
+          "340 → 230",
+          "Nov 2025",
+          {
+            "text": "Refresh",
+            "status": "warn"
+          }
+        ],
+        [
+          "Best running socks",
+          "210 → 150",
+          "Apr 2026",
+          {
+            "text": "Refresh",
+            "status": "warn"
+          }
+        ],
+        [
+          "Heel drop vs stack height (older post)",
+          "180 → 120",
+          "Jun 2025",
+          {
+            "text": "Merge",
+            "status": "bad"
+          }
+        ],
+        [
+          "Road vs trail shoes (2023 post)",
+          "140 → 90",
+          "Aug 2023",
+          {
+            "text": "Merge",
+            "status": "bad"
+          }
+        ],
+        [
+          "Running shoe size guide",
+          "5,900 → 7,300",
+          "Nov 2026",
+          {
+            "text": "Keep",
+            "status": "good"
+          }
+        ]
+      ],
+      "caption": "Sample data. 90-day Google clicks. Refresh = update facts and shoes; Merge = fold into the stronger page and redirect."
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "The plan",
+      "headline": "Refresh the biggest losers first, merge the competing pairs next, then clear out old news posts.",
+      "phases": [
+        {
+          "when": "January",
+          "title": "Refresh",
+          "items": [
+            "Five guides above",
+            "Update shoes and the year"
+          ],
+          "outcome": "Win back about 1,500 clicks every 90 days"
+        },
+        {
+          "when": "February",
+          "title": "Merge",
+          "items": [
+            "9 competing pairs",
+            "Redirect the weaker page"
+          ],
+          "outcome": "One page per search"
+        },
+        {
+          "when": "March",
+          "title": "Tidy",
+          "items": [
+            "38 old news posts",
+            "Redirect or remove"
+          ],
+          "outcome": "A smaller, stronger blog"
+        }
+      ]
+    },
+    {
+      "type": "actions",
+      "eyebrow": "Next month",
+      "headline": "In January we refresh the marathon shoes guide first, then four more guides.",
+      "actions": [
+        {
+          "title": "Refresh Best marathon shoes for 2027",
+          "why": "Lost 1,050 clicks in 90 days",
+          "when": "By 9 Jan"
+        },
+        {
+          "title": "Refresh four more losing guides",
+          "why": "Together they lost 520 clicks",
+          "when": "By 30 Jan"
+        },
+        {
+          "title": "Pick the stronger page in each competing pair",
+          "why": "Ready to merge in February",
+          "when": "By 30 Jan"
+        },
+        {
+          "title": "Set a yearly refresh date on every buying guide",
+          "why": "So they never go stale again",
+          "when": "By 30 Jan"
+        }
+      ]
+    }
+  ]
+}

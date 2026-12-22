@@ -1,0 +1,352 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "90-day SEO review",
+  "cover_title": "Your first 90 days",
+  "cover_subtitle": "1 Jul to 22 Sep 2026  ·  measured against 3 Jun to 30 Jun, the 28 days before we started",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven; CrawlRaven site audits",
+  "footer": "example.com  ·  90-day SEO review  ·  1 Jul to 22 Sep 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "1 Jul 2026",
+    "end": "22 Sep 2026",
+    "baseline_start": "3 Jun 2026",
+    "baseline_end": "30 Jun 2026"
+  },
+  "client_summary": "90-day review: Google clicks are up 30% (18,400 to 23,900 per 28 days) and orders from Google up 27% (410 to 521). We published 24 new pages and refreshed 31. The site health score went from 72 to 92. The trail category slipped, and its rebuild goes live by 16 Oct. Full review: [link to deck].",
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "90-day wins",
+      "headline": "In 90 days, Google clicks grew 30% and orders from Google grew 27% on the month before we started.",
+      "wins": [
+        {
+          "big": "+30%",
+          "label": "Google clicks",
+          "sub": "18,400 to 23,900 per 28 days"
+        },
+        {
+          "big": "+27%",
+          "label": "Orders from Google",
+          "sub": "410 to 521"
+        },
+        {
+          "big": "$62,500",
+          "label": "Sales from Google",
+          "sub": "Up from $49,200"
+        },
+        {
+          "big": "57",
+          "label": "Searches that reached page one",
+          "sub": "Since 1 Jul"
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "eyebrow": "Google traffic since the start",
+      "headline": "Every week since the start beat the weeks before it, and clicks reached 6,160 in the week of 22 Sep.",
+      "metric_label": "Google clicks per week",
+      "categories": [
+        "30 Jun",
+        "7 Jul",
+        "14 Jul",
+        "21 Jul",
+        "28 Jul",
+        "4 Aug",
+        "11 Aug",
+        "18 Aug",
+        "25 Aug",
+        "1 Sep",
+        "8 Sep",
+        "15 Sep",
+        "22 Sep"
+      ],
+      "current": [
+        4520,
+        4610,
+        4700,
+        4820,
+        4960,
+        5100,
+        5260,
+        5410,
+        5560,
+        5780,
+        5920,
+        6040,
+        6160
+      ],
+      "previous": [
+        4380,
+        4450,
+        4410,
+        4520,
+        4470,
+        4390,
+        4560,
+        4500,
+        4430,
+        4610,
+        4580,
+        4520,
+        4600
+      ],
+      "current_label": "Since we started",
+      "previous_label": "13 weeks before",
+      "kpis": [
+        {
+          "label": "Clicks, last 28 days",
+          "now": "23,900",
+          "change": "+30%",
+          "good": true
+        },
+        {
+          "label": "Average position",
+          "now": "13.1",
+          "change": "from 18.6",
+          "good": true
+        },
+        {
+          "label": "Visits that buy",
+          "now": "1.69%",
+          "change": "level with 1.70%",
+          "good": null
+        }
+      ],
+      "callout": "The September guides started ranking in the second half of the month."
+    },
+    {
+      "type": "goal",
+      "eyebrow": "Goal progress",
+      "headline": "At 23,900 clicks a month, the site is ahead of the straight line to 35,000 a month by June 2027.",
+      "categories": [
+        "30 Jun",
+        "28 Jul",
+        "25 Aug",
+        "22 Sep"
+      ],
+      "actual": [
+        18400,
+        19300,
+        21600,
+        23900
+      ],
+      "on_track": [
+        18400,
+        19673,
+        20947,
+        22220
+      ],
+      "start_value": 18400,
+      "now_value": 23900,
+      "goal_value": 35000,
+      "goal_date": "Jun 2027",
+      "on_track_value": 22220,
+      "actual_label": "Clicks in 28 days",
+      "goal_label": "Goal: 35,000 clicks a month",
+      "example": true,
+      "caption": "Up 30% from 18,400. A third of the way from the start to the goal."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Site health",
+      "headline": "The site health score went from 72 to 92, and phone speed is the one area still short of good.",
+      "columns": [
+        "What we checked",
+        "What we found",
+        "Status"
+      ],
+      "widths": [
+        2.4,
+        6.0,
+        1.0
+      ],
+      "rows": [
+        [
+          "Site health score",
+          "72 in June, 92 now, same method",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Double redirects",
+          "86 in June, 0 now",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Links to removed shoes",
+          "26 in June, 3 now",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Duplicate titles",
+          "12% of pages in June, 2% now",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Sales tracking",
+          "Double-counted purchases fixed on 8 Aug",
+          {
+            "text": "Good",
+            "status": "good"
+          }
+        ],
+        [
+          "Main content on phones",
+          "4.6s in June, 3.1s now; good is under 2.5s",
+          {
+            "text": "Fix",
+            "status": "warn"
+          }
+        ]
+      ],
+      "caption": "Sample data. CrawlRaven site audits on 8 Jul and 21 Sep; Lighthouse mobile on 5 page types."
+    },
+    {
+      "type": "work",
+      "eyebrow": "Work delivered",
+      "headline": "We published 24 new pages and refreshed 31, and the new buying guides brought 3,400 clicks in September.",
+      "stats": [
+        {
+          "big": "55",
+          "label": "pages published or updated in 90 days: 24 new, 31 refreshed"
+        },
+        {
+          "big": "1.5s",
+          "label": "faster main content on phones, 4.6s to 3.1s"
+        }
+      ],
+      "items": [
+        {
+          "date": "Sep",
+          "title": "6 new buying guides",
+          "page": "/guides/ (6 guides)",
+          "result": "3,400 clicks in Sep",
+          "screenshot": "assets/page_guide-flat-feet.jpg"
+        },
+        {
+          "date": "29 Aug",
+          "title": "Women's trail shoes page",
+          "page": "/running-shoes/trail/women",
+          "result": "Shown 61K times in Sep",
+          "screenshot": "assets/page_trail-shoes-women.jpg"
+        },
+        {
+          "date": "8 Aug",
+          "title": "Sales tracking fixed",
+          "page": "GA4 purchase event",
+          "result": "Revenue now counted once"
+        },
+        {
+          "date": "22 Aug",
+          "title": "Phone speed work",
+          "page": "All product and category pages",
+          "result": "4.6s to 3.1s"
+        }
+      ],
+      "source_note": "Sample data. Work log from the agency's notes in CrawlRaven; page images are placeholders."
+    },
+    {
+      "type": "setback",
+      "eyebrow": "Needs improvement",
+      "headline": "The trail shoes page slipped from position 6.2 to 9.8. We rebuild it by 16 Oct.",
+      "problem_label": "Trail running shoes category",
+      "problem": {
+        "label": "Google clicks, 28 days",
+        "before": "1,140",
+        "now": "820",
+        "change": "-28%",
+        "why": "A competitor launched a large trail hub with filters by terrain and drop; our page lists shoes with no help choosing."
+      },
+      "action": {
+        "what": "Rebuild the trail page with terrain filters and a short buying guide",
+        "when": "By 16 Oct",
+        "measure": "Back in the top 5 for \"trail running shoes\" by 13 Nov"
+      }
+    },
+    {
+      "type": "positions",
+      "eyebrow": "Rankings",
+      "headline": "57 searches reached page one, led by the size guide, which moved from position 9.6 to 2.8.",
+      "stat": {
+        "big": "57",
+        "label": "searches reached page one",
+        "sub": "212 in June, 269 now"
+      },
+      "queries": [
+        {
+          "label": "running shoe size guide",
+          "before": 9.6,
+          "now": 2.8
+        },
+        {
+          "label": "best running shoes for flat feet",
+          "before": 14.2,
+          "now": 6.1
+        },
+        {
+          "label": "trail running shoes women",
+          "before": 11.3,
+          "now": 7.2
+        },
+        {
+          "label": "carbon plate racing shoes",
+          "before": 18.7,
+          "now": 8.4
+        }
+      ]
+    },
+    {
+      "type": "actions",
+      "eyebrow": "90-day plan",
+      "headline": "Over the next 90 days we rebuild the trail page, finish phone speed and build eight more guides.",
+      "actions": [
+        {
+          "title": "Rebuild the trail shoes page",
+          "why": "Win back position 6 and above",
+          "when": "By 16 Oct"
+        },
+        {
+          "title": "Phone pages under 2.5 seconds",
+          "why": "The last area short of good",
+          "when": "By 30 Oct"
+        },
+        {
+          "title": "8 new buying and fit guides",
+          "why": "Close the gap with Northpace",
+          "when": "Oct to Dec"
+        },
+        {
+          "title": "Black Friday landing page",
+          "why": "Catch deal searches from early November",
+          "when": "By 3 Nov"
+        }
+      ]
+    }
+  ]
+}

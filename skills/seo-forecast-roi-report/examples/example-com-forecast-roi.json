@@ -1,0 +1,297 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "SEO forecast and ROI report",
+  "cover_title": "What SEO could earn in the next six months",
+  "cover_subtitle": "Forecast for Jan to Jun 2027  ·  based on 18 Nov to 15 Dec 2026",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven; CrawlRaven opportunities",
+  "footer": "example.com  ·  SEO forecast and ROI report  ·  Dec 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "18 Nov 2026",
+    "end": "15 Dec 2026",
+    "compare_start": "21 Oct",
+    "compare_end": "17 Nov"
+  },
+  "slides": [
+    {
+      "type": "statement",
+      "eyebrow": "The forecast",
+      "headline": "Moving searches the store already ranks for into the top 3 could add about $10,900 in sales a month by June (estimate).",
+      "text": "The store ranks at positions 4 to 20 for 118 searches shown 410,000 times a month. Each move into the top 3 roughly triples the clicks.",
+      "tiles": [
+        {
+          "big": "118",
+          "label": "Searches at positions 4 to 20",
+          "sub": "Shown 410,000 times a month"
+        },
+        {
+          "big": "~3,400",
+          "label": "Extra clicks a month",
+          "sub": "Likely case, estimate"
+        },
+        {
+          "big": "~90",
+          "label": "Extra orders a month",
+          "sub": "At today's 2.0% rate, estimate"
+        },
+        {
+          "big": "~$10,900",
+          "label": "Extra sales a month",
+          "sub": "At a $121 average order, estimate"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "eyebrow": "Three cases",
+      "headline": "Even the cautious case adds about $5,400 in sales a month; the strong case adds about $16,300.",
+      "categories": [
+        "Cautious",
+        "Likely",
+        "Strong"
+      ],
+      "series": [
+        {
+          "name": "Extra sales a month ($ thousands)",
+          "values": [
+            5.4,
+            10.9,
+            16.3
+          ]
+        }
+      ],
+      "number_format": "0.0",
+      "horizontal": true,
+      "takeaways": [
+        {
+          "change": "$5.4K",
+          "good": null,
+          "label": "Cautious",
+          "detail": "7.5% of views move up: 1,700 clicks, 45 orders"
+        },
+        {
+          "change": "$10.9K",
+          "good": true,
+          "label": "Likely",
+          "detail": "3,400 extra clicks, 90 orders"
+        },
+        {
+          "change": "$16.3K",
+          "good": true,
+          "label": "Strong",
+          "detail": "22% of views move up: 5,100 clicks, 135 orders"
+        }
+      ],
+      "caption": "Sample data. All three are estimates by June 2027."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Where the clicks come from",
+      "headline": "Trail shoe searches offer the most extra clicks, because the store ranks on page two for most of them.",
+      "columns": [
+        "Search group",
+        "Views a month",
+        "Position now",
+        "Target position",
+        "Extra clicks a month"
+      ],
+      "widths": [
+        3.2,
+        1.6,
+        1.4,
+        1.5,
+        1.9
+      ],
+      "rows": [
+        [
+          "Trail running shoes (women and men)",
+          "96,000",
+          "9.4",
+          "3",
+          "800"
+        ],
+        [
+          "Flat feet and stability shoes",
+          "78,000",
+          "6.1",
+          "2",
+          "650"
+        ],
+        [
+          "Product model searches",
+          "88,000",
+          "8.2",
+          "3",
+          "730"
+        ],
+        [
+          "Carbon plate racing shoes",
+          "61,000",
+          "5.8",
+          "2",
+          "500"
+        ],
+        [
+          "Size and fit questions",
+          "87,000",
+          "7.7",
+          "2",
+          "720"
+        ],
+        [
+          "Total",
+          "410,000",
+          "",
+          "",
+          "3,400"
+        ]
+      ],
+      "caption": "Sample data. Extra clicks = views x (8.1% - 2.4%) x 15%, the likely case. Estimates."
+    },
+    {
+      "type": "table",
+      "eyebrow": "How we worked it out",
+      "headline": "Every step uses the store's own numbers, so the forecast moves when they do.",
+      "columns": [
+        "Step",
+        "Number",
+        "Source"
+      ],
+      "widths": [
+        4.0,
+        2.0,
+        3.2
+      ],
+      "rows": [
+        [
+          "Click rate in the top 3",
+          "8.1%",
+          "Search Console, last 28 days"
+        ],
+        [
+          "Click rate at positions 4 to 20",
+          "2.4%",
+          "Search Console, last 28 days"
+        ],
+        [
+          "Visits per click",
+          "1.33",
+          "GA4 visits / Search Console clicks"
+        ],
+        [
+          "Visits that buy",
+          "2.0%",
+          "GA4, last 28 days"
+        ],
+        [
+          "Average order",
+          "$121",
+          "GA4, last 90 days"
+        ],
+        [
+          "Likely case",
+          "15% of these views move into the top 3",
+          "Agency judgement"
+        ]
+      ],
+      "caption": "Sample data."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "What the budget pays for",
+      "headline": "The forecast depends on four pieces of work over six months.",
+      "cards": [
+        {
+          "tag": "Jan to Feb",
+          "title": "Product page rewrites",
+          "body": [
+            "Top 60 shoes first",
+            "Fit notes and reviews"
+          ]
+        },
+        {
+          "tag": "Jan to Jun",
+          "title": "New buying guides",
+          "body": [
+            "Two a month",
+            "Trail and comparisons first"
+          ]
+        },
+        {
+          "tag": "Monthly",
+          "title": "Links from running sites",
+          "body": [
+            "8 to 12 links a month",
+            "Reviews and roundups"
+          ]
+        },
+        {
+          "tag": "Ongoing",
+          "title": "Refresh what ranks",
+          "body": [
+            "Guides at positions 4 to 10",
+            "Titles and internal links"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "When results arrive",
+      "headline": "Most of the gain arrives from March, once rewritten pages and new guides have settled in Google.",
+      "phases": [
+        {
+          "when": "Jan to Feb",
+          "title": "Build",
+          "items": [
+            "Rewrite product pages",
+            "Four new guides"
+          ],
+          "outcome": "About 10% of the gain"
+        },
+        {
+          "when": "Mar to Apr",
+          "title": "Climb",
+          "items": [
+            "Guides reach the top 3",
+            "Links start counting"
+          ],
+          "outcome": "About 50% of the gain"
+        },
+        {
+          "when": "May to Jun",
+          "title": "Full effect",
+          "items": [
+            "Trail searches on page one",
+            "Summer season starts"
+          ],
+          "outcome": "The full $10,900 a month (likely)"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Next step",
+      "headline": "Approve the January to June plan and we start the product page rewrites on 5 January.",
+      "steps": [
+        "Approve the six-month budget",
+        "Confirm the average order value with your finance team",
+        "We report against this forecast every month"
+      ]
+    }
+  ]
+}

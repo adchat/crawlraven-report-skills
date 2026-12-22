@@ -1,0 +1,361 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Month 1 SEO strategy",
+  "cover_title": "Your SEO strategy",
+  "cover_subtitle": "1 Jul to 28 Jul 2026  ·  the first month of work",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven; CrawlRaven site audit; Lighthouse mobile tests",
+  "footer": "example.com  ·  Month 1 SEO strategy  ·  Jul 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "1 Jul 2026",
+    "end": "28 Jul 2026"
+  },
+  "slides": [
+    {
+      "type": "tiles",
+      "eyebrow": "Starting point",
+      "headline": "You start at 18,400 Google clicks a month and 410 orders, so the job is turning more searches into sales.",
+      "wins": [
+        {
+          "big": "18,400",
+          "label": "Google clicks a month",
+          "sub": "3 Jun to 30 Jun, from 1.12M views"
+        },
+        {
+          "big": "410",
+          "label": "Orders from Google",
+          "sub": "$49,200 in sales"
+        },
+        {
+          "big": "1.7%",
+          "label": "Visits that buy",
+          "sub": "24,100 visits from Google"
+        },
+        {
+          "big": "18.6",
+          "label": "Average position",
+          "sub": "Most searches are on page two"
+        }
+      ]
+    },
+    {
+      "type": "scorecard",
+      "eyebrow": "Site health",
+      "headline": "The site scores 68 out of 100. Product data is strong, but phone speed, titles and sales tracking hold it back.",
+      "overall": {
+        "big": 68,
+        "label": "Overall score",
+        "sub": "Fixing double-counted sales and phone speed lifts it the most."
+      },
+      "items": [
+        {
+          "area": "Google access",
+          "score": 90,
+          "finding": "Double redirects are fixed (86 to 0). 26 links to removed shoes remain."
+        },
+        {
+          "area": "Titles and overlapping pages",
+          "score": 56,
+          "finding": "12% of pages share a title, and two pairs of pages compete for one search."
+        },
+        {
+          "area": "Sales tracking",
+          "score": 50,
+          "finding": "GA4 counts a purchase twice when the thank-you page reloads, so sales look 8% higher."
+        },
+        {
+          "area": "Mobile speed",
+          "score": 45,
+          "finding": "Main content shows at 4.6s on phones; good is under 2.5s."
+        },
+        {
+          "area": "Structured data",
+          "score": 90,
+          "finding": "Product markup on all 860 products; guides lack Article markup."
+        },
+        {
+          "area": "AI search",
+          "score": 90,
+          "finding": "AI crawlers allowed; 210 clicks from Google's AI features in July. No llms.txt yet."
+        }
+      ],
+      "note": "Scored with references/scoring.md. Deductions: access -10 (26 broken links); titles -24 (12% duplicates), -20 (two competing pairs); tracking -50 (double-counted purchases); mobile -40 (LCP 4.6s), -15 (CLS 0.18); schema -10; AI -10. Weighted: access x3, titles, tracking and mobile x2, schema and AI x1 = 752/11 = 68. SAMPLE DATA."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "The strategy",
+      "headline": "Four parts: fix phone speed, win the buying-guide searches, climb from page two, and count sales correctly.",
+      "cards": [
+        {
+          "tag": "Part 1",
+          "big": "4.6s",
+          "title": "Faster phone pages",
+          "body": [
+            "71% of shoppers arrive on phones",
+            "Target: under 2.5 seconds",
+            "Images and layout first"
+          ]
+        },
+        {
+          "tag": "Part 2",
+          "big": "160",
+          "title": "Win the guide searches",
+          "body": [
+            "Northpace has 160 guides, you have 38",
+            "Shoppers compare before they buy",
+            "Start with flat feet and trail"
+          ]
+        },
+        {
+          "tag": "Part 3",
+          "big": "41",
+          "title": "Climb from page two",
+          "body": [
+            "41 searches at positions 4 to 20",
+            "Better titles and internal links",
+            "Refresh the guides already ranking"
+          ]
+        },
+        {
+          "tag": "Part 4",
+          "big": "8%",
+          "title": "Count sales correctly",
+          "body": [
+            "Purchases are counted twice today",
+            "Fix the GA4 event",
+            "Report revenue you can trust"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Target searches",
+      "headline": "These six searches are shown 142,000 times a month, and four of them sit on page two or lower.",
+      "columns": [
+        "Search",
+        "Google views (Jun)",
+        "Position now",
+        "Page that should rank"
+      ],
+      "widths": [
+        3.4,
+        1.8,
+        1.4,
+        3.0
+      ],
+      "rows": [
+        [
+          "best running shoes for flat feet",
+          "33,100",
+          "14.2",
+          "Flat feet buying guide"
+        ],
+        [
+          "trail running shoes women",
+          "27,400",
+          "11.3",
+          "Women's trail shoes"
+        ],
+        [
+          "carbon plate racing shoes",
+          "22,200",
+          "18.7",
+          "Racing shoes"
+        ],
+        [
+          "running shoe size guide",
+          "18,100",
+          "9.6",
+          "Size guide"
+        ],
+        [
+          "best cushioned running shoes",
+          "23,600",
+          "7.4",
+          "Cushioned shoes guide"
+        ],
+        [
+          "wide fit running shoes",
+          "17,600",
+          "21.5",
+          "Wide fit shoes"
+        ]
+      ],
+      "caption": "Sample data. Search Console via CrawlRaven, 3 Jun to 30 Jun 2026."
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "3-month roadmap",
+      "headline": "August fixes speed and tracking, September builds guides, October climbs page two.",
+      "phases": [
+        {
+          "when": "August",
+          "title": "Fix and measure",
+          "items": [
+            "Fix double-counted sales",
+            "Image and layout fixes on phones",
+            "Unique titles on 149 pages",
+            "One page per search",
+            "Add llms.txt"
+          ]
+        },
+        {
+          "when": "September",
+          "title": "Win the guide searches",
+          "items": [
+            "Flat feet guide rebuilt",
+            "6 new buying guides",
+            "Article markup on guides",
+            "Size guide refresh",
+            "Links from running blogs"
+          ]
+        },
+        {
+          "when": "October",
+          "title": "Climb from page two",
+          "items": [
+            "Refresh the top 10 guides",
+            "Internal links to target pages",
+            "Racing shoes page rebuilt",
+            "Wide fit category page",
+            "90-day review"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "eyebrow": "Work this month",
+      "headline": "We audited 1,240 pages, removed 86 double redirects and published 6 new pages in July.",
+      "stats": [
+        {
+          "big": "1,240",
+          "label": "pages checked in the full site audit on 8 Jul"
+        },
+        {
+          "big": "6",
+          "label": "new pages published, plus 9 refreshed"
+        }
+      ],
+      "items": [
+        {
+          "date": "8 Jul",
+          "title": "Full site audit",
+          "page": "All 1,240 sitemap pages",
+          "result": "Found 86 double redirects"
+        },
+        {
+          "date": "10 Jul",
+          "title": "Double redirects removed",
+          "page": "86 old URLs from the March move",
+          "result": "All now go straight to the page"
+        },
+        {
+          "date": "17 Jul",
+          "title": "Size guide refreshed",
+          "page": "/size-guide",
+          "result": "Position 9.6 to 6.8"
+        },
+        {
+          "date": "24 Jul",
+          "title": "Wide fit shoes page",
+          "page": "/running-shoes/wide-fit",
+          "result": "Shown 4,100 times in its first week"
+        }
+      ],
+      "source_note": "Sample data. Work log from the agency's notes in CrawlRaven."
+    },
+    {
+      "type": "table",
+      "eyebrow": "How we measure success",
+      "headline": "We track five numbers against June, starting with clicks from Google and orders.",
+      "columns": [
+        "Measure",
+        "June (baseline)",
+        "July",
+        "Target by Jun 2027 (example)"
+      ],
+      "widths": [
+        3.0,
+        2.0,
+        2.0,
+        2.6
+      ],
+      "rows": [
+        [
+          "Google clicks a month",
+          "18,400",
+          "19,300",
+          "35,000"
+        ],
+        [
+          "Orders from Google",
+          "410",
+          "431",
+          "800"
+        ],
+        [
+          "Sales from Google",
+          "$49,200",
+          "$51,700",
+          "$96,000"
+        ],
+        [
+          "Searches on page one",
+          "212",
+          "236",
+          "450"
+        ],
+        [
+          "Main content on phones",
+          "4.6s",
+          "4.6s",
+          "Under 2.5s"
+        ]
+      ],
+      "caption": "Sample data. Targets are examples; the skill asks for the client's own goal."
+    },
+    {
+      "type": "actions",
+      "eyebrow": "Next month",
+      "headline": "In August we fix double-counted sales, speed up phone pages and give each search one page.",
+      "actions": [
+        {
+          "title": "Fix double-counted purchases in GA4",
+          "why": "So revenue in every report is right",
+          "when": "By 8 Aug"
+        },
+        {
+          "title": "Compress product images and reserve their space",
+          "why": "Main content under 3s on phones",
+          "when": "By 22 Aug"
+        },
+        {
+          "title": "Unique titles on 149 pages",
+          "why": "Add model and colour so each page stands apart",
+          "when": "By 29 Aug"
+        },
+        {
+          "title": "One page for each competing pair",
+          "why": "Two pages split clicks for the same search",
+          "when": "By 15 Aug"
+        }
+      ]
+    }
+  ]
+}

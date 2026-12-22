@@ -1,0 +1,212 @@
+{
+  "client": "Example Running Co.",
+  "site": "example.com",
+  "report_title": "Quarterly business review",
+  "cover_title": "Q4 2026 business review",
+  "cover_subtitle": "1 Oct to 15 Dec 2026 vs the 76 days before",
+  "agency": "Example SEO Agency",
+  "source": "Sample data for illustration; Google Search Console and GA4 via CrawlRaven",
+  "footer": "example.com  ·  Quarterly business review  ·  Q4 2026  ·  sample data",
+  "brand": {
+    "primary": "#E8590C",
+    "secondary": "#FF922B",
+    "soft": "#FFF1E6",
+    "dark": "#1A1A1A",
+    "logo": "assets/logo.png",
+    "source": "Made-up brand for the sample: orange #E8590C, accent #FF922B, placeholder logo drawn for this example"
+  },
+  "cover_note": "SAMPLE DATA. Example Running Co., example.com, the agency, the competitors and every number in this deck are made up to show how the slides work. In a real run the skill pulls these numbers from the client's Search Console and GA4 through CrawlRaven.",
+  "closing": {
+    "website": "agency.example",
+    "contact": "hello@agency.example"
+  },
+  "period": {
+    "start": "1 Oct 2026",
+    "end": "15 Dec 2026"
+  },
+  "slides": [
+    {
+      "type": "statement",
+      "eyebrow": "The quarter in one line",
+      "headline": "Sales from Google grew 30% this quarter, even though Google's November update cut product page clicks.",
+      "tiles": [
+        {
+          "big": "$206,900",
+          "label": "Sales from Google",
+          "sub": "Up 30% from $159,600"
+        },
+        {
+          "big": "1,690",
+          "label": "Orders from Google",
+          "sub": "Up 27% from 1,330"
+        },
+        {
+          "big": "71,500",
+          "label": "Google clicks",
+          "sub": "Up 16% from 61,800"
+        },
+        {
+          "big": "2.0%",
+          "label": "Visits that buy",
+          "sub": "Up from 1.8%"
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "eyebrow": "Sales from Google",
+      "headline": "Weekly orders from Google held steady through the update and peaked at 231 in Black Friday week.",
+      "categories": [
+        "6 Oct",
+        "13 Oct",
+        "20 Oct",
+        "27 Oct",
+        "3 Nov",
+        "10 Nov",
+        "17 Nov",
+        "24 Nov",
+        "1 Dec",
+        "8 Dec"
+      ],
+      "current": [
+        148,
+        152,
+        156,
+        149,
+        141,
+        132,
+        128,
+        231,
+        176,
+        162
+      ],
+      "previous": [
+        112,
+        118,
+        121,
+        119,
+        124,
+        128,
+        126,
+        130,
+        133,
+        129
+      ],
+      "metric_label": "Orders from Google per week",
+      "current_label": "Q4 2026",
+      "previous_label": "The 10 weeks before",
+      "kpis": [
+        {
+          "label": "Orders",
+          "now": "1,690",
+          "change": "+27%",
+          "good": true
+        },
+        {
+          "label": "Sales",
+          "now": "$206,900",
+          "change": "+30%",
+          "good": true
+        },
+        {
+          "label": "Average order",
+          "now": "$122",
+          "change": "+$2",
+          "good": true
+        }
+      ],
+      "callout": "Black Friday week (24 Nov) brought 231 orders from Google."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Top 3 wins",
+      "headline": "The three biggest wins were the buying guides, the Black Friday page and the size guide.",
+      "cards": [
+        {
+          "tag": "New this quarter",
+          "big": "6,050",
+          "title": "Buying guides bring shoppers",
+          "body": [
+            "14 guides published since September",
+            "6,050 clicks a month",
+            "Visitors from guides buy at 2.4%",
+            "Grew through Google's update"
+          ]
+        },
+        {
+          "tag": "Seasonal",
+          "big": "$11,800",
+          "title": "Black Friday page paid off",
+          "body": [
+            "Live 3 Nov, two weeks early",
+            "1,460 clicks, 96 orders",
+            "Position 7.1 for running shoe deals",
+            "Becomes the January sale page"
+          ]
+        },
+        {
+          "tag": "Rankings",
+          "big": "1.9",
+          "title": "Size guide reached the top",
+          "body": [
+            "Position 9.6 in June, 1.9 now",
+            "2,640 clicks a month",
+            "Shoppers check sizing before buying",
+            "Links to every shoe page"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setback",
+      "eyebrow": "One risk",
+      "headline": "Product pages lost 19% of their clicks in Google's update, because they use the supplier's text.",
+      "problem_label": "Product pages",
+      "problem": {
+        "label": "Google clicks, 28 days",
+        "before": "9,800",
+        "now": "7,900",
+        "change": "-19%",
+        "why": "Product pages repeat the supplier's description, so Google shows the stores that add something of their own."
+      },
+      "action": {
+        "what": "Rewrite the top 60 product pages with fit notes and reviews",
+        "when": "By 15 Jan",
+        "measure": "9,500 clicks a month by 15 Feb"
+      }
+    },
+    {
+      "type": "actions",
+      "eyebrow": "Next quarter priorities",
+      "headline": "In Q1 we win back product pages, grow the guides and keep the Black Friday page earning.",
+      "actions": [
+        {
+          "title": "Rewrite the top 60 product pages",
+          "why": "Win back the clicks lost in November",
+          "when": "January"
+        },
+        {
+          "title": "10 new comparison guides",
+          "why": "Guides bring the most buyers per visit",
+          "when": "February to March"
+        },
+        {
+          "title": "Turn the deals page into a sale hub",
+          "why": "Keep its links and rankings all year",
+          "when": "January"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Decision needed",
+      "headline": "Should we rewrite all 860 product pages over Q1 and Q2, not just the top 60?",
+      "text": "The top 60 bring 70% of product page clicks. The other 800 would take four extra months of writing.",
+      "steps": [
+        "Approve the top 60 now (included in the plan)",
+        "Decide on the other 800 by 15 Jan"
+      ],
+      "contact": "hello@agency.example"
+    }
+  ]
+}
